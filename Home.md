@@ -2,7 +2,7 @@
 
 ### Integrantes & roles: 
 * Juan José Córdoba Vela: 201922105 [Líder de proyecto]
-* Laura Isabela Martínez: 20201 [Líder de negocio]
+* Laura Isabela Martínez: 202012613 [Líder de negocio]
 * Andrés Peña Diaz: 201913766 [Líder de datos y analítica]
 
 ### Seguimiento al trabajo del grupo
