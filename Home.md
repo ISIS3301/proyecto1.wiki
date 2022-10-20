@@ -18,3 +18,6 @@ En esta reunión solucionamos un bug que se presentó y que estaba siendo bloque
 
 > Reunión de seguimiento 2 - 14 oct 2022 (20 mins)
 Fue una reunión para poder establecer el avance de cada integrante en la decisión que se había tomado para la implementación de los algoritmos a realizar.
+
+> Reunión de finalización 1 - 19 oct 2022 (2 hrs)
+En esta reunión nos enfocamos en dejar todas las cosas correctamente nombradas, bien documentadas, perfeccionar el documento y limpiar el código lo máximo posible para su entendimiento. Adicionalmente, se modificó el modelo que mejor resultado dió para generar los datos con una predicción con base a los datos no etiquetados.
